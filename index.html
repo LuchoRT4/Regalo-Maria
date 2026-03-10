@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Preciosa ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="hearts-container"></div>
+
+    <header>
+        <div class="hero">
+            <img src= "imagenes/6d64df2bc2b0621b5e7186b6f1d9c96c-removebg-preview.png" alt="Snoopy" class="snoopy-float">
+            <h1>¡Feliz Cumpleaños, Preciosa! ❤️</h1>
+            <h2>Para la doctora de mi corazon   </h2>
+            <h2>Para la chica que cura mis malos ratos</h2>
+            <div id="timer">Cargando nuestro tiempo juntos...</div>
+        </div>
+    </header>
+
+    <section class="interactive-msg">
+        <div class="glass-card">
+            <h2>Un mensaje para la doctora mas hermosa del mundo</h2>
+            <p id="phrase">Haz clic para descubrir algo lindo</p>
+            <button onclick="changePhrase()">Ver mensaje</button>
+        </div>
+    </section>
+
+    <section class="medical-journal">
+        <h2>Reporte Médico: Signos Vitales</h2>
+        <div class="vitals-grid">
+            <div class="vital-card"><span>❤️</span><h4>Frecuencia Cardíaca</h4><p>Al 100% cuando sonríes.</p></div>
+            <div class="vital-card"><span>🧠</span><h4>Actividad Cerebral</h4><p>Pensamientos constantes en ti.</p></div>
+            <div class="vital-card"><span>🩸</span><h4>Presión Arterial</h4><p>Sube de la emoción al verte.</p></div>
+            <div class="vital-card"><span>🌡️</span><h4>Temperatura</h4><p>Cálida como tus abrazos.</p></div>
+            <div class="vital-card"><span>😮‍💨</span><h4>Saturación (O2)</h4><p>Me falta el aire si no estás.</p></div>
+            <div class="vital-card"><span>👀</span><h4>Reflejo Pupilar</h4><p>Dilatación total ante tu belleza.</p></div>
+            <div class="vital-card"><span>🍬</span><h4>Nivel de Glucosa</h4><p>Demasiado dulce por tus ojitos de miel.</p></div>
+        <div class="vital-card"><span>👂</span><h4>Audición</h4><p>Atento siempre a tu dulce voz.</p></div>
+        <div class="vital-card"><span>⚡</span><h4>Reflejos</h4><p>Reacciono rápido para cuidarte.</p></div>
+        <div class="vital-card"><span>👄</span><h4>Capacidad Pulmonar</h4><p>Lleno de paz cuando estás cerca.</p></div>
+        </div>
+    </section>
+
+    <section class="bookshelf">
+        <h2>Nuestra Biblioteca de Historias</h2>
+        <p>Haz clic en cada libro para leer un capítulo</p>
+        <div class="book-container">
+            <div class="book" onclick="openBook('El Comienzo', 'Todo empezó con un hola que cambió mi vida para siempre. ¡El mejor inicio de mi historia!')">Capítulo 1</div>
+            <div class="book" onclick="openBook('Tu Cumpleaños', 'Hoy celebramos que el mundo es mejor desde que tú estás en él. ¡Te mereces lo mejor, Dra!, feliz cumpleaños princesa de mi vida')">Capítulo 2</div>
+            <div class="book" onclick="openBook('Personalidad', '¡Tu personalidad tan única, tan espléndida cada día me enamora más, esa chica fría, seca y seria, me tiene de rodillas para ella!')">Capítulo 3</div>
+            <div class="book" onclick="openBook('Nuestro Futuro', 'Me imagino mil aventuras más a tu lado, cumpliendo cada una de tus metas juntos.')">Capítulo 4</div>
+            <div class="book" onclick="openBook('Cosas que me gustan de ti', 'Me gusta cómo me haces reír, cómo me haces sentir especial y cómo me haces querer ser mejor cada día. Me gustan tus hermosos ojos, bella sonrisa, perfecto cabello, admirable cuerpo, encantadores labios, definitivamente me gustas por completo')">Capítulo 5</div>
+            <div class="book" onclick="openBook('Te amo', 'No existe un momento del día que no pare de pensar en ti, te amo demasiado, amo a esa pequeña niña que adoro escuchar hablar, amo esa princesa que cada día es más hermosa, amo a esa doctora que cada día me cura el alma, te amo.')">Capítulo 6</div>
+            <div class="book" onclick="openBook('Como me empezaste a gustar', 'Escucharte hablar sobre cada cosa de tu vida me hizo sentir y querer entenderte más. Me di cuenta que eres la chica que quiero como pareja.')">Capítulo 7</div>
+            <div class="book" onclick="openBook('Una vida juntos', 'Sueño con un futuro donde seamos una familia, estemos casados y vivamos miles de aventuras juntos.')">Capítulo 8</div>
+            <div class="book" onclick="openBook('Mi Doctora', 'Gracias por curarme el alma con solo existir y por el esfuerzo que le pones a tu carrera.')">Capítulo 9</div>
+            <div class="book" onclick="openBook('Tu Sonrisa', 'Es mi medicina favorita contra cualquier mal día. Nunca dejes de sonreír.')">Capítulo 10</div>
+            <div class="book" onclick="openBook('Agradecimiento', 'Gracias por elegirme cada día para ser tu compañero de vida.')">Capítulo 11</div>
+            <div class="book" onclick="openBook('Cómplices', 'Amo cada pequeña aventura y secreto que compartimos nosotros dos.')">Capítulo 12</div>
+            <div class="book" onclick="openBook('Tu Inteligencia', 'Admiro lo brillante que eres, llegarás a ser la mejor doctora del mundo.')">Capítulo 13</div>
+            <div class="book" onclick="openBook('Promesa', 'Siempre estaré aquí para apoyarte en cada meta y en cada noche de estudio.')">Capítulo 14</div>
+        </div>
+    </section>
+
+    <div id="book-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeBook()">&times;</span>
+            <h3 id="modal-title"></h3>
+            <p id="modal-text"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Hecho con ❤️ por Landaeta para su futura Dra. Maria</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
